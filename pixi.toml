@@ -1,0 +1,11 @@
+[workspace]
+authors = ["wimgoossens-dev <wim.goossens@mailfence.com>"]
+channels = ["conda-forge", "https://conda.modular.com/max"]
+name = "Scripts"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+mojo = ">=1.0.0b2,<2"
